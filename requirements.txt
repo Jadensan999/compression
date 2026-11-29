@@ -1,0 +1,12 @@
+# Le conteneur .bin n'a aucune dépendance externe.
+# Dépendances utilisées par la détection, les images et les métriques :
+Pillow>=10.2  # avec ImageTk (pip install Pillow fournit le module ImageTk)
+pillow-avif-plugin>=1.4
+numpy>=1.26
+opencv-python-headless>=4.10
+scikit-image>=0.22
+brotli>=1.1
+lz4>=4.3
+
+# Outils système utilisés via subprocess : ffmpeg, ffprobe, 7z, xz, bzip2, cjxl, djxl.
+# djvulibre-bin (c44/ddjvu) est nécessaire pour activer DjVu en écriture.

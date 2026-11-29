@@ -1,0 +1,6 @@
+# Données de test volumineuses (non publiées)
+image and video to test/
+
+# Fichiers Python générés
+__pycache__/
+*.py[cod]
